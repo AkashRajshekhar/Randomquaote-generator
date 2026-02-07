@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RANDOM QUAOTE</title>
+   <link rel="stylesheet" href="style.css">
+  
+</head>
+<style>
+  :root{
+    --bg1:#0f1724;
+    --bg2:#2b2a4a;
+    --accent1:#ff8a00;
+    --accent2:#e52e71;
+    --glass: rgba(255,255,255,0.06);
+  }
+
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: linear-gradient(135deg,var(--bg1),var(--bg2));
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    color:#fff;
+    padding:32px;
+  }
+
+  .box{
+    width:100%;
+    max-width:520px;
+    padding:40px 32px;
+    border-radius:16px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+    box-shadow: 0 10px 30px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.05);
+    text-align:center;
+    backdrop-filter: blur(6px) saturate(120%);
+    -webkit-backdrop-filter: blur(6px) saturate(120%);
+  }
+
+  .box h1{
+    margin:0 0 20px;
+    font-size:1.5rem;
+    line-height:1.3;
+    letter-spacing:0.2px;
+    color: #fff;
+    text-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    transition: color .2s;
+  }
+
+  .box button{
+    appearance:none;
+    border:0;
+    cursor:pointer;
+    padding:12px 22px;
+    font-size:1rem;
+    font-weight:700;
+    color:#fff;
+    border-radius:999px;
+    background: linear-gradient(90deg,var(--accent1),var(--accent2));
+    box-shadow: 0 8px 24px rgba(229,46,113,0.18);
+    transition: transform .16s cubic-bezier(.2,.9,.3,1), box-shadow .16s, opacity .12s;
+  }
+
+  .box button:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 18px 48px rgba(229,46,113,0.26);
+  }
+
+  .box button:active{
+    transform: translateY(-1px) scale(.995);
+    opacity: .98;
+  }
+
+  @media (max-width:420px){
+    .box{padding:28px 20px}
+    .box h1{font-size:1.15rem}
+    .box button{width:100%; padding:12px; font-size:0.98rem}
+  }
+</style>
+
+<body>
+  <div class="box">
+     <h1>Honesty is the best policy</h1>
+     <button>Random quote</button>
+  </div>
+   
+  <script src="script.js"></script>
+</body>
+</html>
